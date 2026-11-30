@@ -1,0 +1,48 @@
+{
+  "Name": "ISI Bass",
+  "Version": "0.4.0",
+  "Factory Info": {
+    "Vendor": "ISIATA",
+    "URL": "https://isiata.com",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB4973696149736962",
+      "Category": "Audio Module Class",
+      "Name": "ISI Bass",
+      "Vendor": "ISIATA",
+      "Version": "0.4.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD4973696149736962",
+      "Category": "Component Controller Class",
+      "Name": "ISI Bass",
+      "Vendor": "ISIATA",
+      "Version": "0.4.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
